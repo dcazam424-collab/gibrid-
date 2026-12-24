@@ -1,0 +1,6 @@
+{
+  "name": "Gibrid kimyo",
+  "description": "Kimyo fanidan milliy sertifikat imtihoniga tayyorlovchi o'quv platformasi — dc_azam",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
